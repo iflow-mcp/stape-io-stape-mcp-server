@@ -1,11 +1,11 @@
-import { accountTools } from "./account";
-import { containerDomainsTools } from "./container-domains";
-import { containerProxyFilesTools } from "./container-proxy-files";
-import { containerSchedulesTools } from "./container-schedules";
-import { containersTools } from "./containers";
-import { containersAnalyticsTools } from "./containers-analytics";
-import { containersResourcesTools } from "./containers-resources";
-import { resourceTools } from "./resource";
+import { accountTools } from "./account/index.js";
+import { containerDomainsTools } from "./container-domains/index.js";
+import { containerProxyFilesTools } from "./container-proxy-files/index.js";
+import { containerSchedulesTools } from "./container-schedules/index.js";
+import { containersTools } from "./containers/index.js";
+import { containersAnalyticsTools } from "./containers-analytics/index.js";
+import { containersResourcesTools } from "./containers-resources/index.js";
+import { resourceTools } from "./resource/index.js";
 
 export const tools = [
   ...containersTools,
